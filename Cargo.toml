@@ -1,0 +1,14 @@
+[package]
+name = "press-plugin"
+version = "0.1.0"
+edition = "2021"
+description = "Rust SDK for Press plugins (protocol version 1)"
+license = "MIT"
+
+[lib]
+name = "press_plugin"
+path = "src/lib.rs"
+
+[[bin]]
+name = "hello_plugin"
+path = "src/bin/hello_plugin.rs"
